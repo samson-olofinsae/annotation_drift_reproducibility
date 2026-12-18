@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo dataset associated with this repository."
+type: dataset
+title: "Annotation Drift Across Historical VEP Releases Using Invariant Genomic Alleles and Reproducible Annotation Environments: aggregate reproducibility package"
+authors:
+  - family-names: Olofinsae
+    given-names: Samson Ayodeji
+    affiliation: "Independent Bioinformatics Researcher, Akure, Nigeria"
+version: "1.0.0"
+date-released: 2026-12-18
+doi: 10.5281/zenodo.25378581
+url: "https://doi.org/10.5281/zenodo.25378581"

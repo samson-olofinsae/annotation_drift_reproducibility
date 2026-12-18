@@ -1,0 +1,32 @@
+{
+  "status": "PRIVATE_REVIEW_CANDIDATE",
+  "sources": {
+    "aggregate_source_archive_sha256": "315f078da7aec77196c64f2a4fc6feed91e4802175e7595fa340f492e3bb2c0f",
+    "aggregate_verifier_source_sha256": "bc1c28fca097a1faa71d87de42a31c4f492c9a17520bf4bde7a6f2f9a261c853",
+    "C10_original_sha256": "43601106f509b6838c09acace86cf2b0fa1951670b7e4ebb2039cc1b1a798c23",
+    "C11_original_sha256": "55d2ce34ee2a604df1c2599780c2571ecb80b10f6c6c017f9f2c81d2d54d4026",
+    "figure_source_sha256": "74bfa29b928fa7943e472ac9783f3c03f7889c9e716186a2c6e86c3a2942a47e",
+    "figure_table_archive_sha256": "59fe695b0ec21ec21fb1a5cab71c6cf59e759f3bf10b27d3fc64ddee4265a8bd"
+  },
+  "retained_csv_count": 24,
+  "excluded_csvs": [
+    "S2_execution/reference_identities.csv",
+    "S2_execution/registered_command_vectors.csv",
+    "S2_execution/resource_identities.csv"
+  ],
+  "qualification": {
+    "aggregate_numerical_receipt_matching_fields": 21,
+    "tampered_csv_rejected": true,
+    "figure_png_exact_matches": {
+      "figure1.png": true,
+      "figure2.png": true,
+      "figure3.png": true,
+      "figure4.png": true,
+      "figure5.png": true
+    },
+    "new_source_parse_only": 10,
+    "canonical_allele_unit_tests": 9,
+    "raw_pipeline_executed": false,
+    "public_release_authorised": false
+  }
+}

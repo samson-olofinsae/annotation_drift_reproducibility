@@ -1,0 +1,100 @@
+{
+  "pairs": {
+    "T01": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.30538914972229614
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.153271806467731
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.05049585417293448
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.06063563853062324
+        }
+      }
+    },
+    "T02": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.5005289028525945
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.3501047379851901
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.14233516873768573
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.17751653128354541
+        }
+      }
+    },
+    "T03": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.943248967328531
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.1381992090478039
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.10123396953360088
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.03589744891421257
+        }
+      }
+    },
+    "T04": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.6173774447779562
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.3945887588657894
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.15782040517485327
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.21279743733971054
+        }
+      }
+    },
+    "T05": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.9646077641936787
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.42740770991620247
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.22483423246597298
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.19800955535110196
+        }
+      }
+    },
+    "T06": {
+      "allele_endpoints": {
+        "all_transcript_same_canonical_denominator": {
+          "weighted_modification": 0.9723472041790369
+        },
+        "canonical_membership": {
+          "weighted_modification": 0.464002540685446
+        },
+        "canonical_consequence": {
+          "weighted_modification": 0.2380934636265717
+        },
+        "matched_consequence_allele": {
+          "weighted_modification": 0.22862864519287857
+        }
+      }
+    }
+  }
+}

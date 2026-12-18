@@ -1,0 +1,518 @@
+{
+  "allele_environment_evaluations": 800000,
+  "contrast_counts": {
+    "H1_significant": 9,
+    "H2_between_nonestimable": 18,
+    "H2_between_significant": 9,
+    "H2_within_nonestimable": 9,
+    "H2_within_significant": 18
+  },
+  "data_manifest_sha256": "736cc41b683d67e0ea47503d0c4126d03baa62e1dc59a753c6cb6bad17856b6e",
+  "distinct_estimable_count_profiles": 18,
+  "domain_summaries_reconciled": 30,
+  "duplicate_groups": [
+    {
+      "contrasts": [
+        {
+          "contrast_id": "1",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "contrast_id": "19",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M2"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "2",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "20",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "3",
+          "family": "H1",
+          "terms": [
+            "M2",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "21",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M2",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "5",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "6",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "8",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "9",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "11",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "12",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T01"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "22",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "contrast_id": "40",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M2"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "23",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "41",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "24",
+          "family": "H1",
+          "terms": [
+            "M2",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "42",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M2",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "26",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "27",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "29",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "30",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "32",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "33",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T02"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "43",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "contrast_id": "61",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M2"
+          ]
+        }
+      ],
+      "pair": "T03"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "44",
+          "family": "H1",
+          "terms": [
+            "M1",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "62",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M1",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T03"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "45",
+          "family": "H1",
+          "terms": [
+            "M2",
+            "M3"
+          ]
+        },
+        {
+          "contrast_id": "63",
+          "family": "H2_between",
+          "terms": [
+            "modification",
+            "M2",
+            "M3"
+          ]
+        }
+      ],
+      "pair": "T03"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "47",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "48",
+          "family": "H2_within",
+          "terms": [
+            "M1",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T03"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "50",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "51",
+          "family": "H2_within",
+          "terms": [
+            "M2",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T03"
+    },
+    {
+      "contrasts": [
+        {
+          "contrast_id": "53",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "gain",
+            "modification"
+          ]
+        },
+        {
+          "contrast_id": "54",
+          "family": "H2_within",
+          "terms": [
+            "M3",
+            "loss",
+            "modification"
+          ]
+        }
+      ],
+      "pair": "T03"
+    }
+  ],
+  "frame": 4565901,
+  "largest_adjusted_log10_p": -843.987722830874,
+  "loo_reconciled": 240,
+  "manifest_members": 24,
+  "paired_repeatability_comparisons": 400000,
+  "primary_90_116": {
+    "M1": {
+      "eligible": 99893,
+      "estimate": 0.2106776458548014,
+      "log10_p": -4677.863504243082,
+      "lower": 0.20786363944342975,
+      "se": 0.0014357439389541089,
+      "unweighted": 0.212747639974773,
+      "upper": 0.21349165226617303,
+      "weighted_changed": 961874.1206674875,
+      "weighted_eligible": 4565620.2240384305
+    },
+    "M2": {
+      "eligible": 99893,
+      "estimate": 0.9722669439557032,
+      "log10_p": -575927.2361069653,
+      "lower": 0.9710968298665404,
+      "se": 0.0005970079544280164,
+      "unweighted": 0.9753936712282142,
+      "upper": 0.973437058044866,
+      "weighted_changed": 4439001.622488198,
+      "weighted_eligible": 4565620.2240384305
+    },
+    "M3": {
+      "eligible": 100000,
+      "estimate": 0.67083611882498,
+      "log10_p": -35416.35936175737,
+      "lower": 0.6675803293875723,
+      "se": 0.001661147583878613,
+      "unweighted": 0.67789,
+      "upper": 0.6740919082623876,
+      "weighted_changed": 3062971.305779095,
+      "weighted_eligible": 4565901.0
+    }
+  },
+  "primary_individual_ordering_exceptions": [
+    {
+      "pair": "T02",
+      "rates": {
+        "M1": 0.05972281754536363,
+        "M2": 0.5125017859694242,
+        "M3": 0.5146428571428572
+      },
+      "stratum": "ST06"
+    },
+    {
+      "pair": "T02",
+      "rates": {
+        "M1": 0.16556291390728478,
+        "M2": 0.4597420704078076,
+        "M3": 0.10258997645475951
+      },
+      "stratum": "ST07"
+    },
+    {
+      "pair": "T03",
+      "rates": {
+        "M1": 0.15129280223619845,
+        "M2": 0.9329140461215933,
+        "M3": 0.10090817356205853
+      },
+      "stratum": "ST07"
+    },
+    {
+      "pair": "T05",
+      "rates": {
+        "M1": 0.30513806361412094,
+        "M2": 0.9503670045438658,
+        "M3": 0.20248906828119745
+      },
+      "stratum": "ST07"
+    },
+    {
+      "pair": "T06",
+      "rates": {
+        "M1": 0.32533054975643705,
+        "M2": 0.9578983994432846,
+        "M3": 0.287924655230407
+      },
+      "stratum": "ST07"
+    }
+  ],
+  "primary_individual_ordering_pass": 43,
+  "primary_loo_ordering_pass": 48,
+  "primary_runs": 8,
+  "raw_CSQ_entries": 12078874,
+  "sample": 100000,
+  "scope": "Archived aggregate arithmetic, not independent raw biological or pipeline reconstruction; duplicate count profiles are not independent tests.",
+  "source_archive_sha256": "315f078da7aec77196c64f2a4fc6feed91e4802175e7595fa340f492e3bb2c0f",
+  "status": "AGGREGATE_ARITHMETIC_RECONCILED",
+  "strata": 8,
+  "whole_file_equal_pairs": 0,
+  "zero_complete_gain_loss_cells": 36
+}

@@ -1,0 +1,864 @@
+{
+  "pairs": {
+    "T01": {
+      "pair": [
+        90,
+        100
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.045683250224995,
+          "ci95": [
+            0.04424668629466381,
+            0.0471198141553262
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.04213553388347087
+            },
+            "ST02": {
+              "conditional_change": 0.043
+            },
+            "ST03": {
+              "conditional_change": 0.046125
+            },
+            "ST04": {
+              "conditional_change": 0.04594
+            },
+            "ST05": {
+              "conditional_change": 0.06633333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.036862408915559364
+            },
+            "ST07": {
+              "conditional_change": 0.04844893691181596
+            },
+            "ST08": {
+              "conditional_change": 0.06011146496815287
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.30614112488079936,
+          "ci95": [
+            0.30298863363120876,
+            0.30929361613038997
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.3799699924981245
+            },
+            "ST02": {
+              "conditional_change": 0.38083333333333336
+            },
+            "ST03": {
+              "conditional_change": 0.289625
+            },
+            "ST04": {
+              "conditional_change": 0.29606
+            },
+            "ST05": {
+              "conditional_change": 0.3215
+            },
+            "ST06": {
+              "conditional_change": 0.32047435347906844
+            },
+            "ST07": {
+              "conditional_change": 0.24503311258278146
+            },
+            "ST08": {
+              "conditional_change": 0.38893312101910826
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.14117282412591958,
+          "ci95": [
+            0.13879858732128825,
+            0.14354706093055092
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.168625
+            },
+            "ST02": {
+              "conditional_change": 0.171
+            },
+            "ST03": {
+              "conditional_change": 0.14075
+            },
+            "ST04": {
+              "conditional_change": 0.13636
+            },
+            "ST05": {
+              "conditional_change": 0.17166666666666666
+            },
+            "ST06": {
+              "conditional_change": 0.14057142857142857
+            },
+            "ST07": {
+              "conditional_change": 0.13555331315169863
+            },
+            "ST08": {
+              "conditional_change": 0.19096876864929382
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.22289439753804347,
+            "both_disjoint": 0.0034096863126957294,
+            "both_with_overlap": 0.06409782874738924,
+            "removal_only": 0.015739212282670913
+          }
+        }
+      }
+    },
+    "T02": {
+      "pair": [
+        100,
+        110
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.08073679708406713,
+          "ci95": [
+            0.07886152875253143,
+            0.08261206541560283
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.07801950487621906
+            },
+            "ST02": {
+              "conditional_change": 0.07734622437072845
+            },
+            "ST03": {
+              "conditional_change": 0.08325
+            },
+            "ST04": {
+              "conditional_change": 0.08154
+            },
+            "ST05": {
+              "conditional_change": 0.11533333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.05972281754536363
+            },
+            "ST07": {
+              "conditional_change": 0.16556291390728478
+            },
+            "ST08": {
+              "conditional_change": 0.10688694267515923
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.5007905287743498,
+          "ci95": [
+            0.49735269771301716,
+            0.5042283598356825
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.5913978494623656
+            },
+            "ST02": {
+              "conditional_change": 0.6014335722620436
+            },
+            "ST03": {
+              "conditional_change": 0.493375
+            },
+            "ST04": {
+              "conditional_change": 0.48676
+            },
+            "ST05": {
+              "conditional_change": 0.5276666666666666
+            },
+            "ST06": {
+              "conditional_change": 0.5125017859694242
+            },
+            "ST07": {
+              "conditional_change": 0.4597420704078076
+            },
+            "ST08": {
+              "conditional_change": 0.6453025477707006
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.2941148790108748,
+          "ci95": [
+            0.2911003128545109,
+            0.2971294451672387
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.4035
+            },
+            "ST02": {
+              "conditional_change": 0.387
+            },
+            "ST03": {
+              "conditional_change": 0.259625
+            },
+            "ST04": {
+              "conditional_change": 0.24768
+            },
+            "ST05": {
+              "conditional_change": 0.35
+            },
+            "ST06": {
+              "conditional_change": 0.5146428571428572
+            },
+            "ST07": {
+              "conditional_change": 0.10258997645475951
+            },
+            "ST08": {
+              "conditional_change": 0.6264173463298189
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.2628012292963953,
+            "both_disjoint": 0.00013412683503765307,
+            "both_with_overlap": 0.10902784808374621,
+            "removal_only": 0.12882732455917062
+          }
+        }
+      }
+    },
+    "T03": {
+      "pair": [
+        110,
+        116
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.13148798581671234,
+          "ci95": [
+            0.1291501546802759,
+            0.13382581695314877
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.11690422605651413
+            },
+            "ST02": {
+              "conditional_change": 0.11818636439406567
+            },
+            "ST03": {
+              "conditional_change": 0.11925
+            },
+            "ST04": {
+              "conditional_change": 0.13544
+            },
+            "ST05": {
+              "conditional_change": 0.17016666666666666
+            },
+            "ST06": {
+              "conditional_change": 0.0980854407772539
+            },
+            "ST07": {
+              "conditional_change": 0.15129280223619845
+            },
+            "ST08": {
+              "conditional_change": 0.1664012738853503
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.9429643935796871,
+          "ci95": [
+            0.9413320428591176,
+            0.9445967443002565
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.951487871967992
+            },
+            "ST02": {
+              "conditional_change": 0.9553258876479414
+            },
+            "ST03": {
+              "conditional_change": 0.963375
+            },
+            "ST04": {
+              "conditional_change": 0.93812
+            },
+            "ST05": {
+              "conditional_change": 0.9735
+            },
+            "ST06": {
+              "conditional_change": 0.9500642948992714
+            },
+            "ST07": {
+              "conditional_change": 0.9329140461215933
+            },
+            "ST08": {
+              "conditional_change": 0.9705414012738853
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.41726074733748353,
+          "ci95": [
+            0.41386816145437616,
+            0.4206533332205909
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.369625
+            },
+            "ST02": {
+              "conditional_change": 0.36333333333333334
+            },
+            "ST03": {
+              "conditional_change": 0.512875
+            },
+            "ST04": {
+              "conditional_change": 0.4334
+            },
+            "ST05": {
+              "conditional_change": 0.49916666666666665
+            },
+            "ST06": {
+              "conditional_change": 0.28935714285714287
+            },
+            "ST07": {
+              "conditional_change": 0.10090817356205853
+            },
+            "ST08": {
+              "conditional_change": 0.28108215635567935
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.9157788795942029,
+            "both_disjoint": 6.65864604474684e-05,
+            "both_with_overlap": 0.026588534044139144,
+            "removal_only": 0.0005303934808975916
+          }
+        }
+      }
+    },
+    "T04": {
+      "pair": [
+        90,
+        110
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.09569809103522271,
+          "ci95": [
+            0.09367161236333034,
+            0.09772456970711509
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.09252313078269567
+            },
+            "ST02": {
+              "conditional_change": 0.09534922487081181
+            },
+            "ST03": {
+              "conditional_change": 0.09025
+            },
+            "ST04": {
+              "conditional_change": 0.097
+            },
+            "ST05": {
+              "conditional_change": 0.13933333333333334
+            },
+            "ST06": {
+              "conditional_change": 0.07036719531361624
+            },
+            "ST07": {
+              "conditional_change": 0.20634367375392124
+            },
+            "ST08": {
+              "conditional_change": 0.1258212223770655
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.6179332851352644,
+          "ci95": [
+            0.6145772968011047,
+            0.621289273469424
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.7246811702925732
+            },
+            "ST02": {
+              "conditional_change": 0.7199533255542591
+            },
+            "ST03": {
+              "conditional_change": 0.60575
+            },
+            "ST04": {
+              "conditional_change": 0.6011
+            },
+            "ST05": {
+              "conditional_change": 0.6458333333333334
+            },
+            "ST06": {
+              "conditional_change": 0.6459494213459066
+            },
+            "ST07": {
+              "conditional_change": 0.5576856047403277
+            },
+            "ST08": {
+              "conditional_change": 0.7595062711526976
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.3857015754130845,
+          "ci95": [
+            0.3824262886883895,
+            0.38897686213777943
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.5065
+            },
+            "ST02": {
+              "conditional_change": 0.4945
+            },
+            "ST03": {
+              "conditional_change": 0.352375
+            },
+            "ST04": {
+              "conditional_change": 0.34072
+            },
+            "ST05": {
+              "conditional_change": 0.46166666666666667
+            },
+            "ST06": {
+              "conditional_change": 0.5822857142857143
+            },
+            "ST07": {
+              "conditional_change": 0.22906155398587286
+            },
+            "ST08": {
+              "conditional_change": 0.7051919633976527
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.33142047486037907,
+            "both_disjoint": 0.00445387826165032,
+            "both_with_overlap": 0.18792935574237923,
+            "removal_only": 0.09412957627085576
+          }
+        }
+      }
+    },
+    "T05": {
+      "pair": [
+        100,
+        116
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.19799533464567495,
+          "ci95": [
+            0.19524583329051864,
+            0.20074483600083126
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.1835458864716179
+            },
+            "ST02": {
+              "conditional_change": 0.18253042173695616
+            },
+            "ST03": {
+              "conditional_change": 0.186375
+            },
+            "ST04": {
+              "conditional_change": 0.2023
+            },
+            "ST05": {
+              "conditional_change": 0.2623333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.15016430918702672
+            },
+            "ST07": {
+              "conditional_change": 0.30513806361412094
+            },
+            "ST08": {
+              "conditional_change": 0.2525373134328358
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.964447721843414,
+          "ci95": [
+            0.9631379213893033,
+            0.9657575222975247
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.9738684671167792
+            },
+            "ST02": {
+              "conditional_change": 0.9764960826804467
+            },
+            "ST03": {
+              "conditional_change": 0.9795
+            },
+            "ST04": {
+              "conditional_change": 0.96088
+            },
+            "ST05": {
+              "conditional_change": 0.9828333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.9687812544649236
+            },
+            "ST07": {
+              "conditional_change": 0.9503670045438658
+            },
+            "ST08": {
+              "conditional_change": 0.9850746268656716
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.60966293374282,
+          "ci95": [
+            0.6062943523118144,
+            0.6130315151738256
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.645375
+            },
+            "ST02": {
+              "conditional_change": 0.6291666666666667
+            },
+            "ST03": {
+              "conditional_change": 0.656875
+            },
+            "ST04": {
+              "conditional_change": 0.59034
+            },
+            "ST05": {
+              "conditional_change": 0.6851666666666667
+            },
+            "ST06": {
+              "conditional_change": 0.6706428571428571
+            },
+            "ST07": {
+              "conditional_change": 0.20248906828119745
+            },
+            "ST08": {
+              "conditional_change": 0.7423910881241297
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.7074962887101366,
+            "both_disjoint": 0.0002007127936281052,
+            "both_with_overlap": 0.24785041211597048,
+            "removal_only": 0.008900308223678833
+          }
+        }
+      }
+    },
+    "T06": {
+      "pair": [
+        90,
+        116
+      ],
+      "domains": {
+        "M1": {
+          "weighted_change": 0.2106776458548014,
+          "ci95": [
+            0.20786363944342975,
+            0.21349165226617303
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.1956739184796199
+            },
+            "ST02": {
+              "conditional_change": 0.19669944990831806
+            },
+            "ST03": {
+              "conditional_change": 0.193375
+            },
+            "ST04": {
+              "conditional_change": 0.21556
+            },
+            "ST05": {
+              "conditional_change": 0.2798333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.159094156308044
+            },
+            "ST07": {
+              "conditional_change": 0.32533054975643705
+            },
+            "ST08": {
+              "conditional_change": 0.2669187898089172
+            }
+          }
+        },
+        "M2": {
+          "weighted_change": 0.9722669439557032,
+          "ci95": [
+            0.9710968298665404,
+            0.973437058044866
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.9823705926481621
+            },
+            "ST02": {
+              "conditional_change": 0.9836639439906651
+            },
+            "ST03": {
+              "conditional_change": 0.98475
+            },
+            "ST04": {
+              "conditional_change": 0.96868
+            },
+            "ST05": {
+              "conditional_change": 0.9863333333333333
+            },
+            "ST06": {
+              "conditional_change": 0.978854122017431
+            },
+            "ST07": {
+              "conditional_change": 0.9578983994432846
+            },
+            "ST08": {
+              "conditional_change": 0.9936305732484076
+            }
+          }
+        },
+        "M3": {
+          "weighted_change": 0.67083611882498,
+          "ci95": [
+            0.6675803293875723,
+            0.6740919082623876
+          ],
+          "strata": {
+            "ST01": {
+              "conditional_change": 0.718
+            },
+            "ST02": {
+              "conditional_change": 0.7023333333333334
+            },
+            "ST03": {
+              "conditional_change": 0.71225
+            },
+            "ST04": {
+              "conditional_change": 0.65138
+            },
+            "ST05": {
+              "conditional_change": 0.747
+            },
+            "ST06": {
+              "conditional_change": 0.7267857142857143
+            },
+            "ST07": {
+              "conditional_change": 0.287924655230407
+            },
+            "ST08": {
+              "conditional_change": 0.8058484185398846
+            }
+          }
+        }
+      },
+      "partial_membership": {
+        "M2": {
+          "weighted_fractions_of_eligible": {
+            "addition_only": 0.6714148411977003,
+            "both_disjoint": 0.004575897899409111,
+            "both_with_overlap": 0.2900336961810992,
+            "removal_only": 0.006242508677494622
+          }
+        }
+      }
+    }
+  },
+  "descriptive_stratum_ordering": {
+    "T01": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    },
+    "T02": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": false
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": false
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    },
+    "T03": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": false
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    },
+    "T04": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    },
+    "T05": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": false
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    },
+    "T06": {
+      "ST01": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST02": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST03": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST04": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST05": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST06": {
+        "strict_M1_lt_M3_lt_M2": true
+      },
+      "ST07": {
+        "strict_M1_lt_M3_lt_M2": false
+      },
+      "ST08": {
+        "strict_M1_lt_M3_lt_M2": true
+      }
+    }
+  }
+}
